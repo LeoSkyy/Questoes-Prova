@@ -1,0 +1,144 @@
+                   🧠 Questionário — Complexidade de Algoritmos
+                  📘 Versão Fácil
+
+
+1- O que significa a palavra complexidade quando falamos de um algoritmo?
+R- Complexidade mede o quanto um algoritmo consome de tempo e/ou memória conforme o
+tamanho da entrada aumenta.
+
+2- Qual é a diferença entre tempo de execução e uso de memória em um algoritmo?
+R-Tempo de execução é quanto o algoritmo demora para terminar; uso de memória é o
+quanto de espaço ele ocupa durante a execução.
+
+3- Para que serve a notação Big O (O-grande)?
+R-A notação Big O descreve o comportamento assintótico, ou seja, como o tempo de
+execução cresce em relação ao tamanho da entrada.
+
+4- O que representa o termo n dentro da notação O(n)?
+R- O termo n representa o tamanho da entrada (ex: número de elementos em uma lista).
+
+5- Cite um exemplo de algoritmo com complexidade O(1).
+R-Acesso direto a um elemento de um vetor (array[i]).
+
+6- Cite um exemplo de algoritmo com complexidade O(n).
+R-Percorrer todos os elementos de uma lista (busca linear).
+
+7- Qual a complexidade de tempo do algoritmo de Bubble Sort?
+R- O(n²).
+
+8- Qual a complexidade de tempo do algoritmo de Busca Linear?
+R- O(n).
+
+9- O que significa dizer que um algoritmo tem complexidade O(log n)?
+R- O tempo cresce lentamente — típico de algoritmos que dividem o problema pela metade,
+como a busca binária.
+
+10- Qual a diferença entre melhor caso e pior caso de um algoritmo?
+R- Melhor caso: execução mais rápida possível; pior caso: execução mais lenta possível.
+
+11- Em qual tipo de problema geralmente encontramos complexidades exponenciais (O(2■))?
+R-Em problemas de força bruta ou combinatórios, como o caixeiro-viajante.
+
+12- O que é complexidade polinomial?
+R- Quando o tempo cresce como uma potência de n (ex: n², n³).
+
+13- Qual a complexidade do Merge Sort no pior caso?
+R- O(n log n).
+
+14- Em um algoritmo que possui dois loops for aninhados, qual costuma ser sua complexidade?
+R- O(n²).
+
+15-Por que os programadores buscam algoritmos com menor complexidade?
+R- Porque algoritmos mais eficientes economizam tempo e recursos, especialmente em
+entradas grandes.
+
+16- Um algoritmo que analisa cada elemento de uma lista apenas uma vez é O(n). Isso é
+considerado eficiente?
+R- Sim, O(n) é considerado eficiente, pois cresce linearmente.
+
+
+17- A notação Θ (teta) indica o quê em relação ao crescimento da função?
+R- O crescimento exato da função — tanto limite superior quanto inferior.
+
+18- Qual é a complexidade de tempo de um algoritmo que executa três loops aninhados sobre n
+elementos?
+R- O(n³).
+
+19-O que significa dizer que um algoritmo é in-place?
+R- Que ele não usa memória extra significativa (ex: ordenação feita no próprio vetor).
+
+20- Cite um exemplo de estrutura de dados que pode melhorar a eficiência de um algoritmo.
+R- Árvores balanceadas, tabelas hash e heaps.
+
+🔬 Versão Difícil
+1- Explique por que analisamos a complexidade de tempo em função do tamanho da entrada
+(n).
+R- Porque o tamanho da entrada (n) afeta diretamente o número de operações e o
+desempenho do algoritmo.
+
+2- Dê um exemplo de algoritmo cuja complexidade muda dependendo da escolha da estrutura
+de dados.
+R- Exemplo: busca de elemento — em uma lista é O(n), mas em uma tabela hash é O(1).
+
+3- Mostre como se calcula a complexidade assintótica da função f(n) = 4n² + 3n + 10.
+R- O termo de maior grau domina — logo, O(n²).
+
+4- Prove que O(n² + n) = O(n²).
+R- Como n² cresce mais rápido que n, o termo n é desprezável.
+
+5- Qual é a diferença entre as notações O(n) e Ω(n)?
+R- O(n) é o limite superior (pior caso), Ω(n) é o limite inferior (melhor caso).
+
+6- Escreva a relação de recorrência do algoritmo Merge Sort e resolva-a usando o Teorema
+Mestre.
+R- T(n) = 2T(n/2) + n → O(n log n).
+
+7- Mostre um exemplo de algoritmo cuja complexidade é O(n log n) e explique por que esse
+comportamento ocorre.
+R- Exemplo: Merge Sort ou Quick Sort (caso médio) — ocorre porque o problema é dividido
+e combinado.
+
+8- Explique o que significa o custo amortizado em operações de uma tabela hash.
+R- Custo médio por operação após várias execuções.
+
+9- Dado um algoritmo com complexidade T(n) = 2T(n/2) + n, determine sua ordem de
+crescimento.
+R- O(n log n).
+
+10- Compare o desempenho de algoritmos com complexidade O(n log n) e O(n²) para valores
+grandes de n.
+R- O(n log n) cresce muito mais lentamente e é mais eficiente.
+
+11- Um algoritmo recursivo é definido por T(n) = T(n-1) + n. Qual é sua complexidade
+aproximada?
+R- O(n²).
+
+12- Qual o impacto da escolha de pivô na complexidade média do Quick Sort?
+R- Pivô ruim → O(n²); pivô bom → O(n log n).
+
+13- Explique o conceito de limite inferior (lower bound) para algoritmos de ordenação.
+R- Define o menor tempo teórico possível — ex: O(n log n) para ordenação por comparação.
+
+14- Dê um exemplo de problema NP-difícil e explique o que isso significa.
+R- Exemplo: Caixeiro-Viajante — não há algoritmo polinomial conhecido para resolvê-lo.
+
+15- Por que não é possível encontrar algoritmos polinomiais conhecidos para todos os
+problemas NP-completos?
+R- Porque ainda não foi provado que P = NP.
+
+16- Mostre um exemplo prático em que a análise de complexidade pode orientar o design de
+software.
+R- Escolher árvores balanceadas (O(log n)) em vez de listas (O(n)) para buscas rápidas.
+
+17- Explique a diferença entre complexidade no caso médio e no pior caso.
+R- Caso médio: comportamento típico; pior caso: execução mais demorada possível.
+
+18- Um algoritmo que compara todos os pares de elementos em uma lista de tamanho n possui
+qual complexidade?
+R- O(n²).
+
+19- Mostre por que f(n) = n! cresce mais rapidamente do que f(n) = 2■.
+R- Porque multiplica por números cada vez maiores, enquanto 2■ apenas dobra.
+
+20- Se um algoritmo tem tempo T(n) = n² log n + 5n, qual é sua complexidade em notação O?
+R- O(n² log n).
